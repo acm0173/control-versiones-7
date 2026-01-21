@@ -1,0 +1,33 @@
+Adrián Cuevas Martínez (Rama Funcionalidad-inicial) Miembro 1
+
+- Entrar en GitHub
+- Crear un repositorio
+- Envío de invitación a los miembros
+- Nombrarlo según el número del grupo
+- Modificar las opciones del repositorio
+- Añade los colaboradores
+- Creación de la rama llamada (funcionalidad-inicial)
+- Creación del archivo .txt
+- he editado el archivo
+- Guardado los cambios
+
+--------------------------------------------------------
+
+De la Cruz Miranda Zair Omar (Rama Funcionalidad-documento) Miembro 2
+
+- Aceptar la invitación de GitHub
+- Descargar los cambios de sus compañeros mediante comandos
+- Crear una rama "llamada funcionalidad-documento"
+- Crear un documento word y llamarlo de la forma especifica
+- Redactado la base del documento
+- Guardado los cambios
+
+--------------------------------------------------------
+
+Javier Romero Cantero (Rama de modificación y localización del documento) Miembro 3
+
+- Aceptar la invitación de GitGub
+- Cambia la rama donde está el documento word y abrirlo
+- Añadir el contenido que falta
+- Guardar los cambios
+- Subir los cambios al repositorio
